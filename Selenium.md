@@ -51,3 +51,17 @@ WebDriver:
 * [Selenium Releases](https://github.com/SeleniumHQ/selenium/releases)
 * **Selenium - 3** [geckodriver](https://github.com/mozilla/geckodriver/releases)
 
+#### Change Firefox Browser Addon Bar:
+
+By converting [webdriver.xpi](https://gitlab.cs.man.ac.uk/anuj.vaishnav/cslife/tree/master/PageDownloader/selenium/webdriver/firefox) to webdriver.rar file, from this get the `fx4driver.xul` and the change the content
+```xml
+<overlay id="fxdriver-overlay" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
+    <script src="dommessenger.js" />
+    <script src="server.js" />
+    <toolbar id="addon-bar" collapsed="false"> <!-- delete toolbar tag to remove addon-->
+        <toolbaritem>
+            <label id="fxdriver-label" value="GitHUB As Addon Name" tooltiptext="This Firefox can be remote controlled with WebDriver." />
+        </toolbaritem>
+    </toolbar>
+</overlay>
+```
