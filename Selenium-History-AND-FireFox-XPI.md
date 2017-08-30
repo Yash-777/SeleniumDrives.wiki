@@ -1,4 +1,4 @@
-[CHANGELOG](https://github.com/Yash-777/SeleniumSource/blob/master/java/CHANGELOG)
+[`CHANGELOG`](https://github.com/Yash-777/SeleniumSource/blob/master/java/CHANGELOG) _(or)_ [`seleniumhq.github.io`](http://seleniumhq.github.io/selenium/docs/api/javascript/page/Changes.html)
 
 =======
 #### v3.0.0 **« Minimum java version is now 8+.**
@@ -52,6 +52,8 @@ WebDriver:
 * **Selenium - 3** [geckodriver](https://github.com/mozilla/geckodriver/releases)
 
 #### Change Firefox Browser Addon Bar:
+
+> _From this [**`selenium-server-standalone-*.jar`**](http://selenium-release.storage.googleapis.com/index.html) file navigate to « `org.openqa.selenium.firefox` this location to find this file `webdriver.xpi`_
 
 By converting [webdriver.xpi](https://gitlab.cs.man.ac.uk/anuj.vaishnav/cslife/tree/master/PageDownloader/selenium/webdriver/firefox) to webdriver.rar file, from this get the `fx4driver.xul` and the change the content
 ```xml
